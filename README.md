@@ -2,7 +2,7 @@
 
 ⚡ I’m currently working on https://github.com/Cordobo/angularx-qrcode
 
-🔭 I’m currently working with typescript and python.
+🔭 I’m currently working with typescript, python and go.
 
 🌱 I’m currently learning Swift and SwiftUI
 
